@@ -1,0 +1,12 @@
+*.rel
+*.map
+*.elf
+build.log
+
+build/
+.idea/
+.vscode/
+
+# Built from the game and BrawlCrate
+assets/mu_codemenu.pac
+tools/buildpac/bin/

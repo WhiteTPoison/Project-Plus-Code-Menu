@@ -1,0 +1,74 @@
+// Use this file to add any extra symbol linkages not included in BrawlHeaders.
+// The format of linkages depends on where the target symbol resides:
+//  - Rels: "RelID,RelSectionId,offset:symbol_name"
+//  - Global: "address:symbol_name"
+// ut_nw
+80043d60:nwSMSetNodeVisibility
+// gfModelAnimation
+8002858c:gfModelAnimation_getFrame
+80028650:gfModelAnimation_setUpdateRate
+// MuObject
+800b2394:MuObject_create
+800b2e20:MuObject_dt
+800b534c:MuObject_changeAnimN
+800b753c:MuObject_setFrame
+800b6e08:MuObject_setObjScale
+800b6af0:MuObject_getNodeId
+800b7224:MuObject_changeMaterialTex
+// MuMsg
+800b8a0c:MuMsg_dt
+// Message
+8006a964:Message_setDefaultEnv
+8006fe50:CharWriter_Print
+// FontData
+805a0174:g_normalFont
+805a0178:g_normal12Font
+// gfArchive
+800151fc:gfArchive_readFileRequest
+// gfTaskScheduler
+8002e844:gfTaskScheduler_render
+// gfCamera
+80019fa4:gfCameraManager_getManager
+80018de4:gfCamera_setGX
+// nw4r::g3d
+8018ea08:ResFile_Init
+8018e808:ResFile_Release
+801971d0:ResAnmScn_Init
+8018f258:ResMdl_GetResMat
+8019ca18:AnmScnRes_Construct
+8019d8d8:G3dObj_Destroy
+801ac370:ScnRoot_Construct
+801ac5ec:ScnRoot_SetCurrentCamera
+801ac650:ScnRoot_SetAnmScn
+801ac6ec:ScnRoot_RemoveAnmScn
+801ac758:ScnRoot_UpdateFrame
+801acb68:ScnRoot_CalcWorld
+801acbb4:ScnRoot_CalcMaterial
+801acbd0:ScnRoot_CalcVtx
+801acbec:ScnRoot_CalcView
+801acc64:ScnRoot_GatherDrawScnObj
+801acd50:ScnRoot_ZSort
+801acdb0:ScnRoot_DrawOpa
+801ace24:ScnRoot_DrawXlu
+801abe70:ScnGroup_Insert
+801ac0b8:ScnGroup_Remove
+801aaf04:ScnObj_SetMtx
+801a12ac:G3DState_Invalidate
+// gfSceneRoot
+8000d234:gfSceneRoot_setLayerDispStatus
+// Fighter
+8083ae24:Fighter_getOwner
+// replays
+80152b5c:nteFileDataReplay_ct
+80152bdc:nteFileDataReplay_dt
+80152c4c:nteFileDataReplay_setData
+80153610:nteSection_createSection
+8003d1cc:gfCryptoESP_run
+8001d740:gfFileIO_writeSDFile
+8002632c:gfPoolFree
+801e1b34:OSGetTime
+801e1d80:OSTicksToCalendarTime
+// functions BrawlHeaders declares without a symbol
+801f51dc:GXLoadPosMtxImm
+803fa558:strchr
+803fa798:strstr

@@ -1,0 +1,108 @@
+Code Menu
+A: Enter   B: Back   X: Reset   Y: Reset Page   Hold Z: Faster
+-Green = Comments | Blue = Changed
+-A = Enter Submenu | B = Back/Exit
+-X = Reset Selection | Y = Reset Page
+-Hold Z = Scroll Faster
+-Project+ Code Menu
+-Debug Mode Commands
+-Start = Toggle Frame Advance
+-Z = Frame Advance | Hold Z = Slow Motion
+-Special Modes
+-Set attributes to new values
+-Replacement HUD Colors
+Debug Mode Settings: Hitboxes, collisions, frame advance, and other testing tools.
+Endless Friendlies Mode=OFF: Skip the results screen and go right into the next match.
+Endless Friendlies Mode=All Stay: Everyone plays again right away.
+Endless Friendlies Mode=Winner Stays: The winner keeps playing. The loser goes to the back of the line.
+Endless Friendlies Mode=Loser Stays: The loser keeps playing. The winner goes to the back of the line.
+Endless Friendlies Mode=Rotation: Everyone takes turns, no matter who wins.
+Endless Friendlies Stage Selection=Random: Each match in Endless Friendlies is on a random stage.
+Endless Friendlies Stage Selection=Same: Endless Friendlies stays on the stage you picked.
+Alternate Stages=Enabled: Hold L, R, Z, or Y when picking a stage to get its alternate.
+Alternate Stages=Random: Each stage picks one of its alternates at random.
+Alternate Stages=OFF: Always load the normal version of a stage.
+Autoskip Results Screen: Go straight back to the character select after a match.
+Autosave Replays: Save a replay of every match to the SD card.
+Save Previous Replay: Turn this on and close the menu to save the last match's replay.
+Tag-Based Costumes=ON: Tags can load their own costumes. Doesn't work in teams.
+Tag-Based Costumes=ON + Teams: Tags can load their own costumes, even in teams.
+Tag-Based Costumes=OFF: Tags always use the normal costumes.
+Player 1 Codes: Character, damage, and D-Pad options for Player 1.
+Player 2 Codes: Character, damage, and D-Pad options for Player 2.
+Player 3 Codes: Character, damage, and D-Pad options for Player 3.
+Player 4 Codes: Character, damage, and D-Pad options for Player 4.
+Special Modes: Gameplay modifiers, Flight Mode, Big Head Mode, and more.
+HUD Colors: Pick the HUD color for each player.
+Crowd Cheers: The crowd chants for a player who's doing well.
+Code Menu Activation=Default: You can open the Code Menu anywhere.
+Code Menu Activation=PM 3.6: You can open the Code Menu anywhere except during a match.
+Code Menu Activation=OFF: The Code Menu won't open again until you restart the game.
+Debug Mode: Start turns on frame advance. Z moves one frame, or hold it for slow motion.
+Hitbox Display=OFF: Show hitboxes, hurtboxes, and grab boxes.
+Hitbox Display=ON: Hitboxes and hurtboxes are drawn over the characters.
+Hitbox Display=Models Off: Only the hitboxes and hurtboxes are drawn.
+Collision Display: Show each character's environment collision box and ledge grab box.
+Stage Collisions=OFF: Show the stage's floors, walls, ceilings, and ledges.
+Stage Collisions=ON: Collisions are drawn over the stage.
+Stage Collisions=Background Off: Only the collisions are drawn. The stage is hidden.
+Camera Lock: Keep the camera where it is.
+Draw DI: Draw where a character is going to go, with and without DI.
+FPS Display: Show the frame rate in the corner of the screen.
+HUD: Show the damage, stocks, and timer during a match.
+Infinite Shield: Shields stay at full size.
+P1 Character Select: You switch to this character as soon as you close the menu.
+P2 Character Select: You switch to this character as soon as you close the menu.
+P3 Character Select: You switch to this character as soon as you close the menu.
+P4 Character Select: You switch to this character as soon as you close the menu.
+Select Percent: The damage used by the D-Pad option below.
+Press DPad to select percent: Press the D-Pad during a match to set the damage picked above.
+Disable DPad: Turn off this player's D-Pad during a match.
+Input Buffer: How many frames early an input can be and still come out.
+Automatic L-Cancelling: L-cancel every aerial without pressing anything.
+ALC Modifier: How much of the landing lag is left when Automatic L-Cancelling is Modified.
+Red Flash on L-Cancel Failure: Flash red when an L-cancel is missed.
+Gameplay Modifiers: Change hitstun, hitlag, shields, jumpsquat, and other values.
+Flight Mode Settings: Fly around with the control stick.
+Random Angle Mode=Off: Send characters at random angles.
+Random Angle Mode=True Random: Every hit sends at a new random angle.
+Random Angle Mode=Static Random: Each move gets a random angle that stays the same all match.
+Big Head Mode: Make everyone's head bigger.
+Hitstun Multiplier: Frames of hitstun for each unit of knockback.
+Hitlag Multiplier: How much hitlag a hit has for its damage.
+Hitlag Maximum: The most frames of hitlag a hit can have.
+Electric Hitlag Multiplier: Extra hitlag on electric hits.
+SDI Distance: How far each SDI input moves you.
+ASDI Distance: How far ASDI moves you when hitlag ends.
+Walljump Horizontal Multiplier: How far a walljump pushes you away from the wall.
+Minimum Shield Size Scale: How small a shield gets before it breaks.
+Shield Damage Multiplier: How much damage hits do to shields.
+Base Shield Damage: Damage added to every hit on a shield.
+Shield Size Multiplier: How big shields are.
+Shield Tilt Multiplier: How far a shield can be tilted.
+Wall Bounce Knockback Multiplier: How much knockback is left after bouncing off of a wall.
+Knockback Decay Rate: How quickly characters slow down after getting hit.
+Staling Toggle=Default: Each mode decides if moves go stale.
+Staling Toggle=ON: Moves always go stale.
+Staling Toggle=OFF: Moves never go stale.
+Aerial & Dash Attack Item Grab Toggle: Aerials and dash attacks pick up items like they do in vBrawl.
+Jumpsquat Modifier Mode=Disabled: Everyone keeps their normal jumpsquat.
+Jumpsquat Modifier Mode=Replace: Everyone's jumpsquat is the value below.
+Jumpsquat Modifier Mode=Add: The value below is added to everyone's jumpsquat.
+Jumpsquat Modifier Mode=Subtract: The value below is taken away from everyone's jumpsquat.
+Jumpsquat Modifier Mode=Multiply: Everyone's jumpsquat is multiplied by the value below.
+Jumpsquat Modifier Mode=Divide: Everyone's jumpsquat is divided by the value below, rounded down.
+Jumpsquat Modifier Mode=Distance From Value: Jumpsquat is how far a character's normal one is from the value below.
+Jumpsquat Modifier Mode=Random Within Range: Every jump gets a random jumpsquat, from 0 up to the value below.
+Jumpsquat Modifier Value: The number of frames used by the mode above.
+Jumpsquat Modifier Minimum Length: A modified jumpsquat can't be shorter than this.
+Jumpsquat Modifier Maximum Length: A modified jumpsquat can't be longer than this.
+Flight Mode: Fly with the control stick. The top blast zone still counts.
+Max Horizontal Speed: The fastest you can fly left and right.
+Max Vertical Speed: The fastest you can fly up and down.
+Horizontal Acceleration: How quickly you speed up left and right.
+Vertical Acceleration: How quickly you speed up going up and down.
+Player 1: The color of this player's HUD.
+Player 2: The color of this player's HUD.
+Player 3: The color of this player's HUD.
+Player 4: The color of this player's HUD.

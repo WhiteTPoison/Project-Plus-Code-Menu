@@ -155,12 +155,21 @@ namespace CodeMenu {
     void close();
     Line* findLine(const char* name);
     bool isOn(Line* line);
+    void flushHook(u32 address, void* trampoline);
 }
 
 namespace Scene {
     void update(bool isOpen);
     bool isReady();
     void draw();
+    void unload();
+}
+
+namespace HomeMenu {
+    bool isOpen();
+    bool release();
+    void setBan(bool isBanned);
+    void Init(CoreApi* api);
 }
 
 namespace Replay {

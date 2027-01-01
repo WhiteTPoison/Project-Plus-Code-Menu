@@ -54,6 +54,10 @@
 801ac0b8:ScnGroup_Remove
 801aaf04:ScnObj_SetMtx
 801a12ac:G3DState_Invalidate
+// gfHomeMenu
+80037be4:gfHomeMenu_release
+80037d44:gfHomeMenu_setBan
+805a0090:g_gfHomeMenu
 // gfSceneRoot
 8000d234:gfSceneRoot_setLayerDispStatus
 // Fighter
@@ -69,6 +73,8 @@
 801e1b34:OSGetTime
 801e1d80:OSTicksToCalendarTime
 // functions BrawlHeaders declares without a symbol
+80024a34:getMaxFreeSize__13gfHeapManagerFUl
+801f0a30:GXDrawDone
 801f51dc:GXLoadPosMtxImm
 803fa558:strchr
 803fa798:strstr

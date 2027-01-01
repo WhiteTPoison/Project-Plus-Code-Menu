@@ -3,6 +3,7 @@
 #include "code_menu.h"
 #include <OS/OSCache.h>
 #include <OS/OSError.h>
+#include <revolution/GX/GXMisc.h>
 #include <gf/gf_archive.h>
 #include <gf/gf_heap_manager.h>
 #include <gf/gf_model.h>
@@ -65,7 +66,9 @@ namespace Scene {
     using namespace CodeMenu;
 
     const char FILE_PATH[] = "/menu2/mu_codemenu.pac";
-    const Heaps::HeapType HEAP = Heaps::Sound; // has enough room in every scene
+    // The HOME Menu loads here too, and only one of them fits at a time.
+    const Heaps::HeapType HEAP = Heaps::Network;
+    const int MEMORY_NEEDED = 0xB8000;
 
     const char ROW_MODEL[] = "MenMainIcon0122_TopN";
     const char TITLE_MODEL[] = "MenMainTitle_TopN";
@@ -596,17 +599,33 @@ namespace Scene {
         if (s.camera.ptr()) ResFile_Release(&s.camera);
         delete s.archive;
         memset(&s, 0, sizeof(s));
+        HomeMenu::setBan(false);
     }
 
     void load()
     {
+        if (HomeMenu::isOpen()) return CodeMenu::close();
+        if (!HomeMenu::release()) return; // tries again next frame
+        if (gfHeapManager::getMaxFreeSize(HEAP) < MEMORY_NEEDED) {
+            OSReport("Code Menu: not enough room in the Network heap\n");
+            return CodeMenu::close();
+        }
         s.archive = new (HEAP) gfArchive;
         if (!s.archive) return CodeMenu::close();
+        HomeMenu::setBan(true);
         gfArchive_readFileRequest(s.archive, FILE_PATH, HEAP, 0, 0, 0xFF);
         s.state = State_Loading;
     }
 
     bool isReady() { return s.state == State_Ready; }
+
+    void unload()
+    {
+        if (s.state == State_None) return;
+        GXDrawDone();
+        destroy();
+        if (CodeMenu::isOpen()) CodeMenu::close();
+    }
 
     void update(bool isOpen)
     {

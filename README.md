@@ -6,6 +6,8 @@ A [Syriinge](https://github.com/Sammi-Husky/Syriinge) plugin that turns Project+
 
 You open it the same way as before (L + R + D-Pad Down on a GameCube controller), and it still works in the middle of a match. The options and their defaults come from `pf/menu3/data.cmnu`, so a menu you made with [QuickLava's builder](https://github.com/QuickLava/PowerPC-Assembly-Functions) shows up without changing the plugin.
 
+The menu loads into the same memory as the HOME Menu and is freed when you close it, so the HOME Menu is disabled while it's open.
+
 The plugin only replaces the two codes that draw and control the menu. The codes behind the options are still in the GCT.
 
 # Installing

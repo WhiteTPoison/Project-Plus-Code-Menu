@@ -456,6 +456,7 @@ namespace CodeMenu {
 
     bool canOpen()
     {
+        if (HomeMenu::isOpen()) return false;
         if (!s_lines.activation) return true;
         s32 value = s_lines.activation->value;
         return value == 0 || (value == 1 && g_menu->inGame != 1);
@@ -479,6 +480,7 @@ namespace CodeMenu {
         else if (state == Menu_Triggered && !canOpen()) state = Menu_Closed;
         if (state == Menu_Triggered) {
             state = Menu_Open;
+            s_isClosing = false;
             m->oldPause = *g_isPaused;
             m->buttonMask = buttons;
             playSound(Sound_Open);
@@ -552,11 +554,18 @@ namespace CodeMenu {
 
     // ---- hooks ----
 
-    // Syringe doesn't flush the data cache or the trampoline, which can crash a Wii.
+    const u32 HOOK_SIZE = 0x30;
+
+    // Syringe only invalidates the hooked address, which can crash a Wii.
     void flushHook(u32 address, void* trampoline)
     {
         DCFlushRange(reinterpret_cast<void*>(address), 4);
         ICInvalidateRange(reinterpret_cast<void*>(address), 4);
+        // The hook branches to a block in Syringe's heap.
+        s32 offset = static_cast<s32>(*reinterpret_cast<u32*>(address) << 6) >> 6;
+        void* block = reinterpret_cast<void*>(address + (offset & ~3));
+        DCFlushRange(block, HOOK_SIZE);
+        ICInvalidateRange(block, HOOK_SIZE);
         if (trampoline) {
             DCFlushRange(trampoline, 8);
             ICInvalidateRange(trampoline, 8);
@@ -575,5 +584,6 @@ namespace CodeMenu {
         flushHook(PAD_UPDATE_END, NULL);
         api->syReplaceFunc(reinterpret_cast<u32>(gfTaskScheduler_render), render, reinterpret_cast<void**>(&s_render));
         flushHook(reinterpret_cast<u32>(gfTaskScheduler_render), reinterpret_cast<void*>(s_render));
+        HomeMenu::Init(api);
     }
 }

@@ -192,7 +192,7 @@ static class BuildPac
                 if (t.Name.StartsWith("MenMainTtlJ.") && t.Name != first) t.Remove();
 
             AddModel(holding(Background), models, Background);
-            // Shrinks the background textures to fit in the Sound heap.
+            // Shrinks the background textures to save memory.
             foreach (TEX0Node t in Walk(models).OfType<TEX0Node>().Where(t => t.Name.StartsWith("tk_")))
             {
                 TextureConverter format = t.Format == WiiPixelFormat.IA8 ? TextureConverter.IA4
